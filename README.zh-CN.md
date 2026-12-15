@@ -1,4 +1,4 @@
-# SeaTable SQL 查询
+# seatable-plugin-sql-query
 
 [English](README.md)
 
